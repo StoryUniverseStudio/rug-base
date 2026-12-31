@@ -25,8 +25,8 @@ piece.update_tag()
 
 - **Origin:** the middle of the underside. **Length** is along X.
 - **Material slots:** `Ground`, `Back`, `Edge`. **UVs:** `UVMap`, in metres.
-- **Face attributes:** `pile` is 1 where yarn grows. `pattern` is 0, 1 or 2, for the three colours. `tone` differs from tuft to tuft.
-- **Faces:** about 306,000 at Hero, 74,000 at Standard and 4,500 at Background.
+- **Face attributes:** `pile` is 1 where yarn grows. `pattern` is 0, 1 or 2, for the three colours. `tone` differs from tuft to tuft. `shade` is only there at Background, and stands in for the light lost between tufts.
+- **Faces:** about 306,000 at Hero, 74,000 at Standard and 22,000 at Background.
 - Units are metres.
 
 ## Change it

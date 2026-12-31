@@ -81,4 +81,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** at Background, thin pattern lines are kept, and it stores `shade` for the yarn. Hero and Standard are the same as before
 - **1.0.0:** first version
