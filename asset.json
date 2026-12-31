@@ -1,0 +1,108 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
+  "schema": 1,
+  "name": "rug-base",
+  "title": "Rug base",
+  "description": "The woven ground, backing and bound edge of an adjustable rug for Blender.",
+  "version": "1.0.0",
+  "type": "model",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/rug-base",
+  "tags": ["bedroom", "carpet", "fabric", "floor", "home", "mat", "modern", "rug"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "presets": [
+    {"id": "rug-base-1830", "name": "Rug base 1830", "offer": {"kind": "node_group", "name": "Rug base"}, "settings": {}},
+    {
+      "id": "rug-base-900",
+      "name": "Rug base 900",
+      "offer": {"kind": "node_group", "name": "Rug base"},
+      "settings": {"Pattern": "Stripes", "Length": 0.9, "Width": 0.6, "Border": 0.07, "Seed": 2}
+    },
+    {
+      "id": "rug-base-round-1200",
+      "name": "Rug base round 1200",
+      "offer": {"kind": "node_group", "name": "Rug base"},
+      "settings": {"Pattern": "Diamonds", "Length": 1.2, "Width": 1.2, "Round": true, "Seed": 3}
+    }
+  ],
+  "interface": {
+    "offers": [
+      {
+        "name": "Rug base",
+        "kind": "node_group",
+        "file": "Rug base.blend",
+        "settings": [
+          {
+            "name": "Pattern",
+            "type": "choice",
+            "default": "Border",
+            "choices": ["Plain", "Border", "Stripes", "Blocks", "Diamonds"],
+            "description": "Where the three colours of the yarn go"
+          },
+          {"name": "Length", "type": "number", "unit": "m", "default": 1.83, "min": 0.2, "max": 6.0, "description": "Along X"},
+          {"name": "Width", "type": "number", "unit": "m", "default": 1.22, "min": 0.2, "max": 6.0},
+          {"name": "Round", "type": "boolean", "default": false, "description": "Makes an oval, or a circle where Length and Width match"},
+          {
+            "name": "Thickness",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0032,
+            "min": 0.001,
+            "max": 0.01,
+            "description": "Of the backing, without the pile"
+          },
+          {
+            "name": "Tuft spacing",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0048,
+            "min": 0.002,
+            "max": 0.02,
+            "description": "At Hero. Each square of the ground grows one tuft"
+          },
+          {
+            "name": "Border",
+            "type": "number",
+            "unit": "m",
+            "default": 0.11,
+            "min": 0.01,
+            "max": 1.0,
+            "description": "From the edge to the border line"
+          },
+          {
+            "name": "Edge width",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0065,
+            "min": 0.002,
+            "max": 0.02,
+            "description": "Of the bound edge"
+          },
+          {
+            "name": "Waves",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.25,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Places that don't lie quite flat"
+          },
+          {"name": "Curled corners", "type": "number", "unit": "factor", "default": 0.15, "min": 0.0, "max": 1.0},
+          {"name": "Seed", "type": "integer", "default": 1, "min": 0, "max": 100000},
+          {"name": "Edge wear", "type": "number", "unit": "factor", "default": 0.3, "min": 0.0, "max": 1.0},
+          {
+            "name": "Detail",
+            "type": "choice",
+            "default": "Hero",
+            "choices": ["Hero", "Standard", "Background"],
+            "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene"
+          }
+        ],
+        "slots": ["Ground", "Back", "Edge"],
+        "attributes": ["UVMap", "cavity", "pattern", "pile", "tone"]
+      },
+      {"name": "Rug base", "kind": "object", "file": "Rug base.blend"}
+    ]
+  }
+}
